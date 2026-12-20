@@ -1,0 +1,36 @@
+# Cold Monochrome palettes. This is the only place a colour value is written; templates under templates/ refer to
+# {{colorNN}} and the justfile substitutes the hex value (no leading '#'). Two palettes of sixteen slots each:
+# editor.colorNN colours the editor scheme, ui.colorNN the UI theme and icons. Slots of one palette may share a
+# value; the justfile keeps the shipped UI values unique (see its palettes recipe).
+editor.color00=021012
+editor.color01=031619
+editor.color02=03191c
+editor.color03=052e34
+editor.color04=03191c
+editor.color05=052e34
+editor.color06=074851
+editor.color07=074851
+editor.color08=108e9f
+editor.color09=3898a5
+editor.color10=cacaca
+editor.color11=3898a5
+editor.color12=3898a5
+editor.color13=31464a
+editor.color14=007e8e
+editor.color15=063238
+ui.color00=021012
+ui.color01=031619
+ui.color02=03191c
+ui.color03=052e34
+ui.color04=03191c
+ui.color05=03191c
+ui.color06=04272c
+ui.color07=073c43
+ui.color08=094c55
+ui.color09=094c55
+ui.color10=094c55
+ui.color11=094c55
+ui.color12=26c6da
+ui.color13=094c55
+ui.color14=094c55
+ui.color15=0097a7
