@@ -7,3 +7,11 @@ Includes a live palette editor (Alt+Shift+P) with 16 colors for the editor and/o
 the shipped palette: set any slot to any color, or import and export whole palettes.
 
 The palette is inspired by Icecold, built on [icyphox's Icy scheme](https://github.com/icyphox/base16-icy-scheme).
+
+## Screenshots
+
+![Palette editor](asset/palette_editor.png)
+
+![Settings](asset/settings.png)
+
+![Menu](asset/menu.png)
